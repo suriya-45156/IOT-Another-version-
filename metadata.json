@@ -1,0 +1,6 @@
+{
+  "name": "IoT Edge Machine Health Monitor",
+  "description": "A secure full-stack IoT Edge monitoring dashboard that parses real-time machine readings, scores predictive risk, and triggers active maintenance alerts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
